@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movies App</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="bg-gray-100 min-h-screen flex items-center justify-center">
+    <div class="bg-white shadow-lg rounded-xl p-6 w-full max-w-2xl">
+      <h1 class="text-2xl font-bold text-center mb-6">Movies</h1>
+
+      <div class="flex gap-3 mb-4">
+       
+        <input
+          id="title"
+          type="text"
+          placeholder="Title"
+          class="border p-2 rounded w-full"
+        />
+        <input
+          id="year"
+          type="number"
+          placeholder="Year"
+          class="border p-2 rounded w-24"
+        />
+        <input
+          id="gender"
+          type="text"
+          placeholder="Genre"
+          class="border p-2 rounded w-32"
+        />
+
+        <button
+          id="saveBtn"
+          class="bg-blue-500 text-white px-4 rounded hover:bg-blue-600"
+        >
+          Save
+        </button>
+      </div>
+       <h5 class="bg-blue-500 gap-3 mb-4 text-center text-white rounded ">Dainer Selis </h5>
+
+      <ul id="movieList" class="space-y-2"></ul>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
